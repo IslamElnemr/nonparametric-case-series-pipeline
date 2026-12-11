@@ -1,5 +1,7 @@
 # Small-Sample Case Series: Nonparametric Outcomes Pipeline (R)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25097489.svg)](https://doi.org/10.5281/zenodo.25097489)
+
 A reproducible R workflow for a **small single-arm surgical case series** (`n = 31`) with skewed and ceiling-bounded outcomes. It is demonstrated on graft survival after a two-stage reconstructive scalp procedure for cicatricial alopecia, and the same steps apply to any small clinical series.
 
 > **Data notice:** Synthetic data modelled on a real clinical research project; original data withheld for confidentiality.
