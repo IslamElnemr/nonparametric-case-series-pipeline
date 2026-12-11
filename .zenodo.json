@@ -1,0 +1,26 @@
+{
+  "title": "Small-Sample Case Series: Nonparametric Outcomes Pipeline (R)",
+  "description": "Reproducible R pipeline for small single-arm clinical case series: normality screening, exact binomial CIs, Wilcoxon and Kruskal-Wallis tests with rank-biserial and epsilon-squared effect sizes, Holm-adjusted post hoc tests, Fisher's exact test with Cramer's V and Spearman correlation. Synthetic data modelled on a real clinical research project; original data withheld for confidentiality.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Elnemr, Islam Elsayed",
+      "orcid": "0000-0002-4415-7304"
+    }
+  ],
+  "keywords": [
+    "biostatistics",
+    "R",
+    "reproducible research",
+    "synthetic data",
+    "case series",
+    "nonparametric statistics",
+    "effect size",
+    "Kruskal-Wallis",
+    "Wilcoxon rank-sum test",
+    "Holm correction",
+    "plastic surgery"
+  ]
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Small-Sample Case Series: Nonparametric Outcomes Pipeline (R)"
+abstract: "Reproducible R pipeline for small single-arm clinical case series: normality screening, exact binomial CIs, Wilcoxon and Kruskal-Wallis tests with rank-biserial and epsilon-squared effect sizes, Holm-adjusted post hoc tests, Fisher's exact test with Cramer's V and Spearman correlation."
+authors:
+  - family-names: "Elnemr"
+    given-names: "Islam Elsayed"
+    orcid: "https://orcid.org/0000-0002-4415-7304"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/IslamElnemr/nonparametric-case-series-pipeline"
+keywords:
+  - "biostatistics"
+  - "R"
+  - "reproducible research"
+  - "synthetic data"
+  - "case series"
+  - "nonparametric statistics"
+  - "effect size"
+  - "Kruskal-Wallis"
+  - "Wilcoxon rank-sum test"
+  - "Holm correction"
+  - "plastic surgery"

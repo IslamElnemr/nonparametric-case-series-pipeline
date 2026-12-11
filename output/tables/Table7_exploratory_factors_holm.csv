@@ -1,0 +1,6 @@
+"Factor","Test","Effect_size","Effect_measure","P_value","P_Holm"
+"Age (years)","Spearman",-0.57,"rho","<0.001","0.004"
+"Stage interval (days)","Spearman",-0.196,"rho","0.291","0.872"
+"Sex","Wilcoxon rank-sum",0.22,"rank-biserial r","0.413","0.872"
+"Clinical assessment","Kruskal-Wallis",0.297,"epsilon-squared","0.064","0.255"
+"Donor area","Kruskal-Wallis",0.058,"epsilon-squared","0.417","0.872"
